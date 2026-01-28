@@ -67,7 +67,7 @@ export class DiscoveryService {
     return httpServices;
   }
 
-  getDiscoveredServices(port: number): any {
+  getDiscoveredServices(port: number): HttpService | undefined {
     return this.discoveredServices.find((service) => service.port === port);
   }
 }
